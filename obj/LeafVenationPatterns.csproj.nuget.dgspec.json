@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/x_x/Programming/Personal/LeafVenationPatterns/LeafVenationPatterns.csproj": {}
+  },
+  "projects": {
+    "/home/x_x/Programming/Personal/LeafVenationPatterns/LeafVenationPatterns.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/x_x/Programming/Personal/LeafVenationPatterns/LeafVenationPatterns.csproj",
+        "projectName": "LeafVenationPatterns",
+        "projectPath": "/home/x_x/Programming/Personal/LeafVenationPatterns/LeafVenationPatterns.csproj",
+        "packagesPath": "/home/x_x/.nuget/packages/",
+        "outputPath": "/home/x_x/Programming/Personal/LeafVenationPatterns/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/x_x/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Raylib-cs": {
+              "target": "Package",
+              "version": "[7.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/nix/store/sfyp8yir8yb726pisq3bndccvb6fmcii-dotnet-sdk-8.0.122/share/dotnet/sdk/8.0.122/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
