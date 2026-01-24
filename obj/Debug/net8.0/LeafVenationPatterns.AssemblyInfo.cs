@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LeafVenationPatterns")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de04b001d42aad64fbe73f03c31217a86c9c0c39")]
 [assembly: System.Reflection.AssemblyProductAttribute("LeafVenationPatterns")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LeafVenationPatterns")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

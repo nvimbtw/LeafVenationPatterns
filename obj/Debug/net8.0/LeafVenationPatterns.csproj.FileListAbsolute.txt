@@ -20,3 +20,4 @@
 /home/x_x/Programming/Personal/LeafVenationPatterns/obj/Debug/net8.0/LeafVenationPatterns.pdb
 /home/x_x/Programming/Personal/LeafVenationPatterns/obj/Debug/net8.0/LeafVenationPatterns.genruntimeconfig.cache
 /home/x_x/Programming/Personal/LeafVenationPatterns/obj/Debug/net8.0/ref/LeafVenationPatterns.dll
+/home/x_x/Programming/Personal/LeafVenationPatterns/obj/Debug/net8.0/LeafVenationPatterns.sourcelink.json
